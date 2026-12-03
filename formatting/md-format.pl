@@ -241,6 +241,8 @@ sub format_plain_text {
     # An ASCII period after an English word may be an abbreviation or decimal.
     $text =~ s/。/\x00MD_FORMAT_FULL_STOP\x00/g;
     $text =~ tr/；：，！？/;:,!?/;
+    # Move a label's trailing colon outside bold before spacing punctuation.
+    $text =~ s{(?<![\\*])\*\*(?!\s)([^*\r\n]+?)[ \t]*:[ \t]*\*\*(?!\*)}{**$1**:}g;
     $text =~ s/“([^"\n]*)”/"$1"/g;
     $text =~ s/‘([^'\n]*)’/'$1'/g;
 
