@@ -28,3 +28,4 @@
 7. [./formatting/](./formatting/) 保存项目文档格式规范和 Markdown 格式化脚本 .
 8. [./js-ts-tutorial/](./js-ts-tutorial/) 是 JavaScript 和 TypeScript 语法教程 , 不依赖具体项目 .
 9. [./mongodb-tutorial/](./mongodb-tutorial/) 是 MongoDB 入门教程 , 包括基本操作、数据建模和 TS/JS、Go、Java 程序示例 .
+10. [./yarn-tutorial/](./yarn-tutorial/) 是 Yarn、package.json、scripts 和 Workspaces 的入门教程 .
