@@ -20,7 +20,7 @@
 如果一台设备有多个检测项目 , 可以另建 `test_details` 表 :
 
 | product_no | item_code | target_point | measured_value | result |
-| --- | --- | --- : | --- : | --- |
+| --- | --- | --- | --- | --- |
 | `P-001` | `PT1` | 20 | 20 | qualified |
 | `P-001` | `CT1` | 5 | 4.99 | qualified |
 
